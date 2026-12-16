@@ -1,0 +1,43 @@
+{
+  "root": "885c2c9011aea2610ab2c5ef6a8182109860b3bf224e9ce866b921c8c6a0673b",
+  "leaf_count": 4,
+  "total_ugnot": 11000000,
+  "claims": [
+    {
+      "index": 0,
+      "address": "g1lw7t3mkll4wgllpgtmfuyauttsvkvtzg4sjkhj",
+      "amount_ugnot": 5000000,
+      "proof": [
+        "1326061766257e069a684d759d24edcdc1be87115b7a862097c48476de624d67",
+        "710effe97a772bca1171e2576ab5ce068cf12062c2205f7afeda8e5e77e6d631"
+      ]
+    },
+    {
+      "index": 1,
+      "address": "g1yh2fujd9xrjlcrju2vdtvmmqu3vurrcya8dte9",
+      "amount_ugnot": 3000000,
+      "proof": [
+        "314cfa07b31cb34c175b181ebf8b100d15505301c2963b2be33ce9fbaae4590a",
+        "710effe97a772bca1171e2576ab5ce068cf12062c2205f7afeda8e5e77e6d631"
+      ]
+    },
+    {
+      "index": 2,
+      "address": "g1lw7t3mkll4wgllpgtmfuyauttsvkvtzg4sjkhj",
+      "amount_ugnot": 2000000,
+      "proof": [
+        "edeccadd16b6454ef1f1d729b00ca9b527747e5838c96eccba5db022eaed3c15",
+        "981f2ccd58de3648f2d2d25541e1668ab0c98dc38e94b174a9f2625644f111a5"
+      ]
+    },
+    {
+      "index": 3,
+      "address": "g1yh2fujd9xrjlcrju2vdtvmmqu3vurrcya8dte9",
+      "amount_ugnot": 1000000,
+      "proof": [
+        "2fb29947511e8c35cb548e187219ba56bd5bb1a89fcd52403a1b3949fc250543",
+        "981f2ccd58de3648f2d2d25541e1668ab0c98dc38e94b174a9f2625644f111a5"
+      ]
+    }
+  ]
+}
